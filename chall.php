@@ -1,7 +1,7 @@
 <?php
 
 $secret = "D3f4agUEBsQDD3R5vCZRmIMALUMqh0Rw";
-$flag = "LEST2024{0ld_vUln3rab1liTtY_in_php_7_jUzt_f0r_1nF0rm4t10on}";
+$flag = "Kaliber{0ld_vUln3rab1liTtY_in_php_7_jUzt_f0r_1nF0rm4t10on}";
 
 if ($_SERVER['REQUEST_METHOD'] === 'GET') {
     echo "hello i am web server\n";
